@@ -1,0 +1,9 @@
+project: savantenvs/winchecksec
+target: fuzz_checksec
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_checksec/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_checksec
+    libfuzzer: true
+    timeout: 5
